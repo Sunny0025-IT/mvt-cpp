@@ -6,7 +6,7 @@
 
 C++14 library for decoding [Mapbox Vector Tiles](https://www.mapbox.com/vector-tiles/).
 
-This is a dependency of [MapVina Native](https://github.com/mapvina/mapvina-native).
+This is a dependency of [MapVina Native](https://github.io/github/mapvina/mapvina-native).
 
 Forked from [`mapbox/vector-tile`](https://github.com/mapbox/vector-tile).
 
